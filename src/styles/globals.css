@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* ===== Design system MIRADOR AUTOMOBILE : graphite + orange sécurité ===== */
+@theme {
+  --color-graphite-950: #0d1117;
+  --color-graphite-900: #141a22;
+  --color-graphite-800: #1c2430;
+  --color-graphite-700: #2a3441;
+  --color-steel-50: #f5f6f8;
+  --color-steel-100: #e8ebf0;
+  --color-steel-300: #b4bdc9;
+  --color-steel-500: #6b7686;
+  --color-brand-400: #ff8a45;
+  --color-brand-500: #f26b1d;
+  --color-brand-600: #e0530f;
+  --color-success-500: #1f9d62;
+  --color-danger-500: #d6392f;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 0.75rem;
+}
+
+html { color-scheme: light; }
+body {
+  background: var(--color-steel-50);
+  color: var(--color-graphite-900);
+  font-family: var(--font-sans);
+  min-height: 100dvh;
+}
+:focus-visible { outline: 2px solid var(--color-brand-500); outline-offset: 2px; }
