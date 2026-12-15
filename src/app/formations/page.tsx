@@ -25,7 +25,7 @@ export default async function FormationsPage() {
       .order("title"),
     supabase.from("currencies").select("code, symbol"),
   ]);
-  const symbols = new Map<string, string>((currencies ?? []).map((c: { code: string; symbol: string }) => [c.code, c.symbol]));
+  const symbols = new Map<string, string>((currencies ?? []).map((c: { code: string; symbol: string }): [string, string] => [c.code, c.symbol]));
   const list = (courses ?? []) as Course[];
 
   return (
