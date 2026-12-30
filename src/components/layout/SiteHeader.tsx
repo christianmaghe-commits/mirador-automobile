@@ -15,6 +15,9 @@ export async function SiteHeader() {
           <Link href="/formations" className="text-steel-300 hover:text-white">
             Formations
           </Link>
+          <Link href="/guides" className="text-steel-300 hover:text-white">
+            Guides
+          </Link>
           {user ? (
             <>
               <Link href={homeFor(user.roles)} className="text-steel-300 hover:text-white">
